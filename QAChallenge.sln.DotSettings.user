@@ -1,0 +1,16 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	
+	
+	
+	
+	
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=ee2b8802_002D0cdf_002D4d50_002Da03b_002De1f8d55b5491/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Add_ShouldReturnSumOfParameters" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;Or&gt;&#xD;
+    &lt;TestAncestor&gt;&#xD;
+      &lt;TestId&gt;xUnit::6D127FEF-C3F0-48C8-ACE7-6EA87DD963BE::.NETFramework,Version=v4.8::QAChallengeTest.CalculatorTests.Add_ShouldReturnSumOfParameters&lt;/TestId&gt;&#xD;
+      &lt;TestId&gt;xUnit::6D127FEF-C3F0-48C8-ACE7-6EA87DD963BE::.NETFramework,Version=v4.8::QAChallengeTest.SampleFile1ReaderTest.GetFileData_ShouldReadSampleFileAndReturnData&lt;/TestId&gt;&#xD;
+      &lt;TestId&gt;xUnit::6D127FEF-C3F0-48C8-ACE7-6EA87DD963BE::.NETFramework,Version=v4.8::QAChallengeTest.SampleFileBReaderTest&lt;/TestId&gt;&#xD;
+    &lt;/TestAncestor&gt;&#xD;
+    &lt;ProjectFile&gt;6D127FEF-C3F0-48C8-ACE7-6EA87DD963BE/f:SampleFile1ReaderTest.cs&lt;/ProjectFile&gt;&#xD;
+  &lt;/Or&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>

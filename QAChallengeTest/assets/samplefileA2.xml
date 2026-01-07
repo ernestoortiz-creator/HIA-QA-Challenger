@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Company name="TechNova Solutions" industry="Software Development">
+    <Metadata>
+        <InformationFrom>2025-01-02</InformationFrom>
+        <GeneratedAt>2025-01-10</GeneratedAt>
+    </Metadata>
+    <Reservations>
+        <Reservation>
+            <Id>123</Id>
+            <Client>John Dow</Client>
+        </Reservation>
+        <Reservation>
+            <Id>456</Id>
+            <Client>Jane Dow</Client>
+        </Reservation>
+    </Reservations>
+    <Statistics>
+        <Statistics>
+            <Name>Total Reservations</Name>
+            <Value>15</Value>
+        </Statistics>
+        <Statistics>
+            <Name>Total Reservations By Group</Name>
+            <Value>26</Value>
+        </Statistics>
+        <Statistics>
+            <Name>Occupied Rooms</Name>
+            <Value>50</Value>
+        </Statistics>
+        <Statistics>
+            <Name>Cancelled Reservations</Name>
+            <Value>6</Value>
+        </Statistics>
+    </Statistics>
+    <Revenues>
+        <Revenue>
+            <Source>AMEX</Source>
+            <Amount>23321.232</Amount>
+        </Revenue>
+        <Revenue>
+            <Source>Master Card</Source>
+            <Amount>35452.232</Amount>
+        </Revenue>
+        <Revenue>
+            <Source>Cash</Source>
+            <Amount>1000</Amount>
+        </Revenue>
+    </Revenues>
+</Company>

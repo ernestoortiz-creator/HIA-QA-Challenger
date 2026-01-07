@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QAChallenge", "QAChallenge\QAChallenge.csproj", "{56A05DD5-AB65-4311-9C49-FBEE0A768CE1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QAChallengeTest", "QAChallengeTest\QAChallengeTest.csproj", "{6D127FEF-C3F0-48C8-ACE7-6EA87DD963BE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{56A05DD5-AB65-4311-9C49-FBEE0A768CE1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56A05DD5-AB65-4311-9C49-FBEE0A768CE1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56A05DD5-AB65-4311-9C49-FBEE0A768CE1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56A05DD5-AB65-4311-9C49-FBEE0A768CE1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D127FEF-C3F0-48C8-ACE7-6EA87DD963BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D127FEF-C3F0-48C8-ACE7-6EA87DD963BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D127FEF-C3F0-48C8-ACE7-6EA87DD963BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D127FEF-C3F0-48C8-ACE7-6EA87DD963BE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

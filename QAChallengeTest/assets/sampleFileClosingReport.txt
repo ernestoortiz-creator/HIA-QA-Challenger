@@ -1,0 +1,24 @@
+﻿HOTEL SABINE
+CLOSING DAY REPORT WITH DATE 2025-01-10
+REVENUE
+ACCOUNT           NET VALUE           PTD                 YTD
+AMEX                         23,241.00      231,451,212.00         23,234,112,111.00
+VISA                        122,241.00      212,221,212.00          1,123,212,111.00
+TOTAL REVENUE               145,482.00      443,672,424.00         24,357,324,222.00
+--------------------------------------------------------------------------------------
+TAX
+Room Sales Tax                      23.02
+Misc State Sales Tax               345.22
+County/City Tax                     23.32
+TOTAL TAX                          391.56 
+--------------------------------------------------------------------------------------
+STATS
+ATTRIBUTE         NET VALUE           PTD                 YTD                
+OCCUPIED ROOMS                      12                 234              3,224           
+RESERVED ROOMS                      23                 134              1,500           
+CANCELED ROOMS                      23                 213              1,234           
+TOTAL STATS                         58                 581              5,958
+--------------------------------------------------------------------------------------
+FORECASTS
+Reservations cancelled              20
+New reservations                    15
