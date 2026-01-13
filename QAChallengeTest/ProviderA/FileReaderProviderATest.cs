@@ -25,7 +25,7 @@ namespace QAChallengeTest
             byte[] fileBytes = File.ReadAllBytes(filePath);
             FileInformation result = readerProviderA.GetFileData(fileBytes);
 
-            Assert.Equal(result.Date, new DateTime(2025, 01, 10));
+            Assert.Equal(new DateTime(2025, 01, 10), result.Date);
             Assert.True(result.Data.FindAll(data => data.Attribute == FileReaderProviderA.PrefixStats + FileReaderProviderA.Separator + "TOTAL RESERVATIONS").Count == 1);
             Assert.True(result.Data.FindAll(data => data.Attribute == FileReaderProviderA.PrefixStats + FileReaderProviderA.Separator + "TOTAL RESERVATIONS BY GROUP").Count == 1);
             Assert.True(result.Data.FindAll(data => data.Attribute == FileReaderProviderA.PrefixStats + FileReaderProviderA.Separator + "OCCUPIED ROOMS").Count == 1);
